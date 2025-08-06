@@ -1,0 +1,315 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+* {
+	padding: 0px;
+	margin: 0;
+	box-sizing: border-box;
+	font-family: "Rubik", sans-serif;
+}
+.flex {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+
+/* Header  */
+header {
+	padding: 35px 10%;
+}
+
+nav li {
+	float: left;
+	list-style-type: none;
+}
+nav li a {
+	display: inline-block;
+	text-decoration: none;
+	padding: 10px;
+	margin: 0px 10px;
+	text-transform: uppercase;
+	color: hsl(229, 31%, 21%)
+}
+
+nav li a#login {
+	background-color: hsl(0, 94%, 66%);
+	color: hsl(0, 0%, 97%);
+	padding: 10px 25px;
+	border-radius: 5px;
+}
+
+
+/* Main  */
+
+/* Section 1 */
+section.hero {
+	padding: 50px 5% 50px 10%;
+	position: relative;
+}
+
+#curve-bg {
+	width: 35%;
+	height: 300px;
+	background-color: hsl(231, 69%, 60%);
+	position: absolute;
+	bottom: 50px;
+	right: 0px;
+	border-radius: 150px 0px 0px 150px
+}
+
+section.hero > div:first-child {
+	width: 40%;
+}
+section.hero > div:nth-child(2) {
+	width: 55%;
+	z-index: 2;
+}
+section.hero > div > img {
+	width: 100%;
+}
+
+Section.hero h1 {
+	font-size: 2.8rem;
+	font-weight: 500;
+	color: hsl(229, 31%, 21%);
+}
+
+Section.hero p {
+	font-size: 1rem;
+	color: hsl(231, 25%, 60%);
+	margin: 25px 0px;
+	line-height: 1.5;
+}
+
+Section.hero a {
+	display: inline-block;
+	padding: 12px 20px;
+	margin-right: 10px;
+	text-decoration: none;
+	border-radius: 5px;
+}
+
+Section.hero a#get-chrome {
+	background-color: hsl(231, 69%, 60%);
+	color: hsl(0, 0%, 97%);
+}
+Section.hero a#get-firefox {
+	background-color: hsl(0, 0%, 97%);
+	color: hsl(229, 31%, 21%);
+	box-shadow: 0px 4px 5px hsl(229, 31%, 71%);
+}
+
+/* Section 2 */
+section.features {
+	padding: 50px 10%;
+	position: relative
+}
+
+section.features > h2, section.extension > h2, section.faq > h2 {
+	text-align: center;
+	font-size: 2rem;
+	font-weight: 500;
+	color: hsl(229, 31%, 21%);
+}
+
+section.features > p, section.extension > p, section.faq > p {
+	text-align: center;
+	max-width: 550px;
+	margin: 10px auto;
+	font-size: 1.1rem;
+	color: hsl(231, 25%, 60%)
+}
+#feature-curve-bg {
+	width: 35%;
+	height: 300px;
+	background-color: hsl(231, 69%, 60%);
+	position: absolute;
+	bottom: 0px;
+	left: 0px;
+	border-radius: 0px 150px 150px 0px;
+	z-index: 1;
+}
+
+section.features > div {
+	margin: 30px auto;
+}
+
+section.features div.feature-tabs {
+	max-width: 700px;
+	margin: 20px auto;
+	border-bottom: 1px solid hsl(231, 25%, 80%);
+}
+
+div.feature-tabs > p {
+	padding: 30px;
+	cursor: pointer;
+	color: hsl(231, 25%, 60%)
+}
+div.feature-tabs > p.active, div.feature-tabs > p:hover {
+	border-bottom: 4px solid hsl(0, 94%, 66%);
+	padding-bottom: 26px;
+}
+
+div.feature-content {
+	margin: 50px 0px;
+}
+div.feature-content > img{
+	width: 50%;
+	z-index: 2;
+}
+
+div.feature-content > div{
+	width: 40%
+}
+div.feature-content > div h2{
+	font-size: 2rem;
+	font-weight: 500;
+}
+div.feature-content > div p{
+	font-size: 1.05rem;
+	color: hsl(231, 25%, 60%);
+	margin: 20px 0px;
+	line-height: 1.5;
+}
+
+div.feature-content > div a, section.extension article > button, section.faq > a {
+	display: inline-block;
+	padding: 12px 20px;
+	margin-right: 10px;
+	text-decoration: none;
+	border-radius: 5px;
+	background-color: hsl(231, 69%, 60%);
+	color: hsl(0, 0%, 97%);
+	border: none;
+}
+
+/* Extension */
+section.extension, section.faq {
+	padding: 40px 10%;
+	text-align: center;
+	margin: 50px 0px;
+}
+
+section.extension > div {
+	align-items: flex-end;
+}
+
+section.extension article {
+	background-color: #fff;
+	box-shadow: 0px 4px 5px hsl(229, 31%, 71%);
+	max-width: 300px;
+	border-radius: 10px;
+	text-align: center;
+	margin-top: 20px;
+}
+
+section.extension article > img {
+	width: 100px;
+	margin: 20px 0px 30px;
+}
+section.extension article > h3 {
+	color: hsl(229, 31%, 21%);
+	font-weight: 500;
+	font-size: 1.2rem
+}
+section.extension article > p {
+	color: hsl(231, 25%, 60%);
+	margin: 10px 0px 20px;
+}
+section.extension article > img[alt="dots"] {
+	width: 100%;
+	margin-bottom: 20px;
+}
+section.extension article > button{
+	margin-bottom: 20px;
+}
+section.extension article#firefox-article {
+	transform: translateY(35px)
+}
+section.extension article#opera-article {
+	transform: translateY(70px)
+}
+
+/* FAQ Section  */
+section.faq {
+	margin: 100px 0px;
+}
+section.faq article{
+	border-top: 1px solid hsl(0, 0%, 77%);
+	text-align: left;
+	padding-right: 20px;
+}
+section.faq article:last-child{
+	border-bottom: 1px solid hsl(0, 0%, 77%);
+}
+
+section.faq > div {
+	max-width: 600px;
+	margin: 30px auto;
+}
+
+article .accordion-header {
+	padding: 20px 0px;
+	cursor: pointer;
+}
+article .accordion-header + p {
+	display: none;
+	padding-bottom: 20px;
+}
+
+/* Newsletter section */
+section.newsletter {
+	background-color: hsl(231, 69%, 60%);
+	text-align: center;
+	color: hsl(0, 0%, 97%);
+	padding: 50px;
+}
+section.newsletter > p {
+	text-transform: uppercase;
+	font-size: 0.8rem;
+	letter-spacing: 2px;
+}
+section.newsletter > h2 {
+	font-size: 1.6rem;
+	margin: 25px auto;
+	max-width: 400px;
+	font-weight: 500;
+}
+section.newsletter form.flex {
+	max-width: 400px;
+	align-items: stretch;
+	margin: auto;
+}
+section.newsletter input {
+	padding: 10px 20px;
+	border-radius: 5px;
+	min-width: 250px;
+	border: none;
+} 
+section.newsletter form.flex button {
+	padding: 10px 20px;
+	cursor: pointer;
+	background-color: hsl(0, 94%, 66%);
+	color: hsl(0, 0%, 97%);
+	border-radius: 5px;
+	border: none;
+}
+
+footer {
+	background-color: hsl(229, 31%, 21%);
+	padding: 30px 10%;
+}
+footer nav {
+	margin-left: 30px;
+}
+footer nav li a {
+	color: hsl(0, 0%, 97%);
+	font-size: 0.9rem
+}
+
+footer svg {
+	margin: 0px 10px;
+	cursor: pointer;
+}
+svg:hover * {
+	fill: hsl(0, 94%, 66%);
+}
